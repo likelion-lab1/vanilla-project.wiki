@@ -1,0 +1,13 @@
+# [Home](https://github.com/likelion-lab1/vanilla-project/wiki)
+
+## [Product Backlog](https://github.com/orgs/likelion-lab1/projects/3)
+
+## Progress
+<details>
+    <summary> 🧑‍💻 데일리 스크럼 </summary>
+
+- [2023년 1월 27일 금요일](https://github.com/likelion-lab1/vanilla-project/wiki/23-01-27)
+
+</details>
+
+## Ground Rule
