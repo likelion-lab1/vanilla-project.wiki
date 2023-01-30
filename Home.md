@@ -9,7 +9,7 @@ LAB1의 Vanilla Project의 오신것을 환영합니다!😎
 ## DevLab1 프로젝트의 구성원
 |[오승택(5wintaek)](https://github.com/5wintaek)|[구아영(guahyoung)](https://github.com/guahyoung)|[김보미(choisuhyeok1255)](https://github.com/bomi5375)|[이로운(rowooncoding)](https://github.com/rowooncoding)|[배상우(bsw98)](https://github.com/bsw98)|[이승언(Eonii2)](https://github.com/Eonii2)|
 |---|---|---|---|---|---|
-|![오승택](https://avatars.githubusercontent.com/u/109938280?v=4){: width="100%" height="100%"}|![구아영](https://avatars.githubusercontent.com/u/97956483?v=4)|![김보미](https://avatars.githubusercontent.com/u/114911005?v=4)|![이로운](https://avatars.githubusercontent.com/u/114975279?v=4)|![배상우](https://avatars.githubusercontent.com/u/119388194?v=4)|![이승언](https://avatars.githubusercontent.com/u/117621144?v=4)|
+|![오승택](https://avatars.githubusercontent.com/u/109938280?v=4)|![구아영](https://avatars.githubusercontent.com/u/97956483?v=4)|![김보미](https://avatars.githubusercontent.com/u/114911005?v=4)|![이로운](https://avatars.githubusercontent.com/u/114975279?v=4)|![배상우](https://avatars.githubusercontent.com/u/119388194?v=4)|![이승언](https://avatars.githubusercontent.com/u/117621144?v=4)|
 
 
 
