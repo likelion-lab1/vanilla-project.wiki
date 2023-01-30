@@ -2,6 +2,8 @@
 
 ## [Product Backlog](https://github.com/orgs/likelion-lab1/projects/3)
 
+### Vanilla Project
+
 ## Progress
 <details>
     <summary> 🧑‍💻 데일리 스크럼 </summary>
