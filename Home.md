@@ -9,7 +9,10 @@ LAB1의 Vanilla Project의 오신것을 환영합니다!😎
 ## DevLab1 프로젝트의 구성원
 | [구아영(guahyoung)](https://github.com/guahyoung) | [오승택(5wintaek)](https://github.com/5wintaek) | [김보미(choisuhyeok1255)](https://github.com/bomi5375) | [이로운(rowooncoding)](https://github.com/rowooncoding) | [배상우(bsw98)](https://github.com/bsw98) | 
 [이승언(Eonii2)](https://github.com/Eonii2) | 
-|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|
+| ![구아영님의 프로필 사진](https://avatars.githubusercontent.com/u/97956483?v=4) | ![오승택님의 프로필 사진](https://avatars.githubusercontent.com/u/109938280?v=4) | ![김보미님의 프로필 사진](https://avatars.githubusercontent.com/u/114911005?v=4) | ![이로운님의 프로필 사진](https://avatars.githubusercontent.com/u/114975279?v=4) | ![배상우님의 프로필 사진(https://avatars.githubusercontent.com/u/119388194?v=4) | ![이승언님의 프로필 사진(https://avatars.githubusercontent.com/u/117621144?v=4) | 
+
+
 
 
 ### 프로젝트 시안
