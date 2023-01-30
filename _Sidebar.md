@@ -36,5 +36,5 @@
 
 ## Ground Rule
 
-- [git flow branch 전략]()
+- [git flow branch 전략](https://github.com/likelion-lab1/vanilla-project/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [코딩 컨벤션](https://github.com/likelion-lab1/vanilla-project/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
