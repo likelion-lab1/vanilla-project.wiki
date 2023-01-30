@@ -6,13 +6,12 @@ LAB1의 Vanilla Project의 오신것을 환영합니다!😎
 
 팀 그라운드 룰, 데일리 스크럼 및 스프린트 회고의 과정들의 기록들을 남기는 공간입니다🗓️
 
-### 구성원
- - 이로운(팀장)
- - 오승택
- - 배상우
- - 이승언
- - 김보미
- - 구아영
+## DevLab1 프로젝트의 구성원
+| [구아영(guahyoung)](https://github.com/guahyoung) | [오승택(5wintaek)](https://github.com/5wintaek) | [김보미(choisuhyeok1255)](https://github.com/bomi5375) | [이로운(rowooncoding)](https://github.com/rowooncoding) | [배상우(bsw98)](https://github.com/bsw98) | 
+[이승언(Eonii2)](https://github.com/Eonii2) | 
+|:---:|:---:|:---:|
+| ![류하준의 프로필 사진](https://avatars.githubusercontent.com/u/71176945?v=4) | ![신봉철의 프로필 사진](https://avatars.githubusercontent.com/u/71061236?v=4) | ![최수혁의 프로필 사진](https://avatars.githubusercontent.com/u/72919631?v=4) |
+
 ### 프로젝트 시안
 ![image](https://user-images.githubusercontent.com/114975279/215317159-cc340910-0a5a-4f61-8a97-1893ad61a6b8.png)
 
