@@ -23,6 +23,16 @@
 
 </details>
 
+<details>
+    <summary>🤦‍♂️ 주간 스프린트 회고</summary>  
+
+- [Week1]()
+- [Week2]()
+- [Week3]()
+
+
+</details>
+
 ## Ground Rule
 
 - [git flow branch 전략]()
