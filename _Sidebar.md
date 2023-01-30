@@ -2,7 +2,7 @@
 
 ## [Product Backlog](https://github.com/orgs/likelion-lab1/projects/3)
 
-### Vanilla Project(https://github.com/likelion-lab1/vanilla-project/wiki#vanilla-project)
+### [Vanilla Project](https://github.com/likelion-lab1/vanilla-project/wiki#vanilla-project)
 
 ## Progress
 <details>
