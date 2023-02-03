@@ -18,6 +18,8 @@
 - [2023년 2월 1일 수요일](https://github.com/likelion-lab1/vanilla-project/wiki/23-02-01)
 </details>
 
+-[2023년 2월 2일 목요일]()
+
 <details>
     <summary> 🧐 주간 스프린트 회의</summary>  
 
