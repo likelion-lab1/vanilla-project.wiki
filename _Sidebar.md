@@ -25,7 +25,7 @@
 <details>
     <summary> 🧐 주간 스프린트 회의</summary>  
 
-- [2월 3일 ~ 7일]()
+- [2월 3일 ~ 7일](https://github.com/likelion-lab1/vanilla-project/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [2월 8일 ~ 10일]()
 
 
