@@ -23,7 +23,16 @@ LAB1의 Vanilla Project의 오신것을 환영합니다!😎
 |29|[30](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-1%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[31](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|||
 
 
+|일|월|화|수|목|금|토|
+|---|---|---|---|---|---|---|
+||||[1](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-2%EC%9B%94-1%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[2](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-2%EC%9B%94-2%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[3](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-2%EC%9B%94-3%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|4|
+|5|[6](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-2%EC%9B%94-6%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[7]()|[8]()|[9]()|10|11|
+|12|13|14|15|16|17|18|
+|19|20|21|22|23|24|25|
+|26|27|28|||||
 
+
+## 주간 스프린트 회의
 
 
 
