@@ -38,7 +38,7 @@
 <details>
     <summary>🤦‍♂️ 주간 스프린트 회고</summary>  
 
-- [1월 27일 ~ 31일](https://github.com/likelion-lab1/vanilla-project/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [1월 27일 ~ 31일](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-1%EC%9B%94-27%EC%9D%BC-~-31%EC%9D%BC-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
 - [2월 1일 ~ 4일](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-2%EC%9B%94-8%EC%9D%BC-~-10%EC%9D%BC-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
