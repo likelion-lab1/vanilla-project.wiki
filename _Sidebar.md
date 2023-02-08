@@ -29,7 +29,7 @@
 
 - [1월 27일 ~ 31일](https://github.com/likelion-lab1/vanilla-project/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
-- [2월 1일 ~ 4일]()
+- [2월 1일 ~ 4일](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-2%EC%9B%94-1%EC%9D%BC-~-4%EC%9D%BC-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 - [2월 6일 ~ 8일](https://github.com/likelion-lab1/vanilla-project/wiki/2%EC%9B%94-6%EC%9D%BC-~-8%EC%9D%BC)
 
