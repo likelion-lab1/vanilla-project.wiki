@@ -31,6 +31,7 @@
 
 - [2월 1일 ~ 4일]()
 
+- [2월 6일 ~ 8일](https://github.com/likelion-lab1/vanilla-project/wiki/2%EC%9B%94-6%EC%9D%BC-~-8%EC%9D%BC)
 
 </details>
 
