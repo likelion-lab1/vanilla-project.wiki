@@ -11,13 +11,16 @@ LAB1의 Vanilla Project의 오신것을 환영합니다!😎
 |---|---|---|---|---|---|
 |![오승택](https://github.com/5wintaek.png)|![구아영](https://github.com/guahyoung.png)|![김보미](https://avatars.githubusercontent.com/u/114911005?v=4)|![이로운](https://avatars.githubusercontent.com/u/114975279?v=4)|![배상우](https://avatars.githubusercontent.com/u/119388194?v=4)|![이승언](https://avatars.githubusercontent.com/u/117621144?v=4)|
 
+### 데일리 스크럼
 
-
-
-
-### 프로젝트 시안
-![image](https://user-images.githubusercontent.com/114975279/215317159-cc340910-0a5a-4f61-8a97-1893ad61a6b8.png)
-
+#### 프로젝트 1주차 (1월 27일~2월 5일)
+|일|월|화|수|목|금|토|
+|---|---|---|---|---|---|---|
+|1|2|3|4|5|6|7|
+|8|9|10|11|12|13|14|
+|15|16|17|18|19|20|21|
+|22|23|24|25|26|[27](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-1%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|28|
+|29|[30](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-1%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|[31](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)|||
 
 
 
