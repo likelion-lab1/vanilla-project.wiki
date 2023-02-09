@@ -33,7 +33,9 @@ LAB1의 Vanilla Project의 오신것을 환영합니다!😎
 
 
 ## 주간 스프린트 회의
-
+|Sprint1|Sprint2|Sprint3|
+|---|---|---|
+|[1월 27일]()|[1월 27일 ~ 1월 31일](https://github.com/likelion-lab1/vanilla-project/wiki/2023%EB%85%84-1%EC%9B%94-27%EC%9D%BC-~-31%EC%9D%BC-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[2월 1일 ~ 4일]()|2월 5일 ~ 8일|
 
 
 
