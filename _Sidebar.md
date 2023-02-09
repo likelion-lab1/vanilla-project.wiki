@@ -1,10 +1,10 @@
 # [Home](https://github.com/likelion-lab1/vanilla-project/wiki)
 
 
-## 📚[Product Backlog](https://github.com/orgs/likelion-lab1/projects/3)
+## 📚 [Product Backlog](https://github.com/orgs/likelion-lab1/projects/3)
 
 
-## Progress
+## ✏️ Progress
 <details>
     <summary> 🧑‍💻 데일리 스크럼 </summary>
 
@@ -48,7 +48,7 @@
 
 </details>
 
-## 👑Ground Rule
+## 👑 Ground Rule
 
 - [git flow branch 전략](https://github.com/likelion-lab1/vanilla-project/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
